@@ -11,3 +11,5 @@ Appli de sport à la maison : séances guidées, chronos, défis, badges et suiv
 
 Importer ce dépôt, laisser la commande de build vide, commande de déploiement `npx wrangler deploy`.
 Chaque modification envoyée sur `main` met l'appli à jour.
+
+À chaque nouvelle version, augmenter `VERSION` dans `public/index.html` et `v` dans `public/version.json` : les téléphones se mettent alors à jour tout seuls.
